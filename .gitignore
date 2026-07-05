@@ -1,0 +1,7 @@
+# .gitignore
+*.log
+*.exe
+*.o
+.DS_Store
+__pycache__/
+lab-0-tutorial/
